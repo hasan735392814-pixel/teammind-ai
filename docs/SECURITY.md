@@ -1,10 +1,11 @@
 # Security and Privacy Baseline
 
 ## Repository and environment
-- Keep the repository private.
-- Never commit `.env`, `.env.local`, Atlassian API tokens, private keys, or exported customer data.
-- Use Codespaces or Forge's supported secret management for local credentials.
+- The repository is intentionally Public; treat every committed file as publicly readable.
+- Never commit `.env`, `.env.local`, Atlassian API tokens, private keys, credentials, or exported customer data.
+- Use Codespaces secrets or Forge's supported secret management for credentials; never paste secrets into chat or source files.
 - Review every dependency and requested permission before adding it.
+- Keep generated local state such as `.forge/` out of version control.
 
 ## Forge permissions
 - Start with the minimum Jira scopes required for the first read-only project overview.
