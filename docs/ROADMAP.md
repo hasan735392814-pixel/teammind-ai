@@ -4,7 +4,7 @@
 - [x] Create an independent GitHub repository.
 - [x] Verify the repository and initial files.
 - [x] Define product scope, architecture, and security baseline.
-- [ ] Confirm repository visibility is Private.
+- [x] Confirm repository is intentionally Public; keep credentials, tokens, and customer data out of Git history.
 - [ ] Generate the official Forge starter structure using the installed CLI.
 - [ ] Verify the generated manifest and dependencies.
 
